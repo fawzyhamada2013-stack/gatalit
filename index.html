@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Crime</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loadingScreen">
+    <h1>🏙️ CITY CRIME</h1>
+    <p>Open World Crime Game</p>
+    <button id="startBtn">ابدأ اللعبة</button>
+</div>
+
+<div id="hud">
+
+    <div id="playerInfo">
+
+        <div class="bar">
+            <span>❤️ الصحة</span>
+            <div class="value">
+                <div id="healthBar"></div>
+            </div>
+        </div>
+
+        <div class="bar">
+            <span>🛡 الدرع</span>
+            <div class="value">
+                <div id="armorBar"></div>
+            </div>
+        </div>
+
+        <div class="bar">
+            <span>🔫 الذخيرة</span>
+            <div class="value">
+                <div id="ammoBar"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="moneyBox">
+        💵
+        <span id="money">500</span>
+    </div>
+
+    <div id="wantedLevel">
+        ⭐⭐⭐⭐⭐
+    </div>
+
+</div>
+
+<canvas id="gameCanvas" width="1600" height="900"></canvas>
+
+<div id="miniMapContainer">
+    <canvas id="miniMap" width="200" height="200"></canvas>
+</div>
+
+<div id="missionBox">
+    <h2>المهمة الحالية</h2>
+
+    <p id="missionText">
+        اذهب إلى زعيم العصابة.
+    </p>
+
+    <button id="acceptMission">
+        بدء المهمة
+    </button>
+
+</div>
+
+<div id="shop">
+
+    <h2>🛒 متجر الأسلحة</h2>
+
+    <button id="buyPistol">
+        شراء مسدس
+    </button>
+
+    <button id="buyRifle">
+        شراء رشاش
+    </button>
+
+    <button id="buyArmor">
+        شراء درع
+    </button>
+
+    <button id="buyHealth">
+        علاج
+    </button>
+
+    <button id="closeShop">
+        إغلاق
+    </button>
+
+</div>
+
+<div id="garage">
+
+    <h2>🚗 الجراج</h2>
+
+    <button id="spawnSedan">
+        سيارة سيدان
+    </button>
+
+    <button id="spawnSUV">
+        سيارة SUV
+    </button>
+
+    <button id="spawnSport">
+        سيارة رياضية
+    </button>
+
+    <button id="closeGarage">
+        إغلاق
+    </button>
+
+</div>
+
+<div id="pauseMenu">
+
+    <h1>إيقاف مؤقت</h1>
+
+    <button id="resumeGame">
+        متابعة
+    </button>
+
+    <button id="saveGame">
+        حفظ
+    </button>
+
+    <button id="loadGame">
+        تحميل
+    </button>
+
+    <button id="settingsBtn">
+        الإعدادات
+    </button>
+
+</div>
+
+<div id="settings">
+
+    <h2>الإعدادات</h2>
+
+    <label>
+
+        مستوى الصوت
+
+        <input
+            type="range"
+            id="volume"
+            min="0"
+            max="100"
+            value="100"
+        >
+
+    </label>
+
+    <label>
+
+        جودة الرسوم
+
+        <select id="quality">
+
+            <option>Low</option>
+
+            <option selected>Medium</option>
+
+            <option>High</option>
+
+        </select>
+
+    </label>
+
+    <button id="closeSettings">
+        إغلاق
+    </button>
+
+</div>
+
+<div id="dialogBox">
+
+    <div id="npcName">
+        الزعيم
+    </div>
+
+    <div id="dialogText">
+        مرحبًا بك...
+    </div>
+
+    <button id="nextDialog">
+        التالي
+    </button>
+
+</div>
+
+<div id="missionComplete">
+
+    <h1>
+        ✅ تمت المهمة
+    </h1>
+
+    <p id="rewardText">
+        +500$
+    </p>
+
+</div>
+
+<div id="gameOver">
+
+    <h1>
+        GAME OVER
+    </h1>
+
+    <button id="restart">
+        إعادة اللعب
+    </button>
+
+</div>
+
+<div id="victory">
+
+    <h1>
+        YOU WIN
+    </h1>
+
+    <button id="continueGame">
+        متابعة
+    </button>
+
+</div>
+
+<div id="mobileControls">
+
+    <button id="up">▲</button>
+
+    <div>
+
+        <button id="left">◀</button>
+
+        <button id="down">▼</button>
+
+        <button id="right">▶</button>
+
+    </div>
+
+    <button id="shoot">
+        🔫
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
